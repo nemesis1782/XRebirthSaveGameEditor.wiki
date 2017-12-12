@@ -1,0 +1,68 @@
+Current functionality:
+- Save game info page
+-- Now let's you remove mods from the save game header
+- Log view page
+- Change skunk equipment
+-- Translations for equipment lists
+-- Can only change to all equipment
+-- Current version cannot create shields if they aren't installed yet
+-- Current version can only change weapons in existing weapon slots. It cannot add new weapon slots. Working on that.
+- Change skunk inventory
+-- add all inventory types
+-- Change amount of ware currently in inventory
+-- Remove ware from inventory
+- Change skunk ammunition
+-- add all ammunition types
+-- Change amount of ammunition currently in inventory
+-- Remove ammunition from inventory
+- Change Skunk amount of Recruit/Veteran/elite marines (You can add as many marines as you want. However I have not tested the in game consiquences of adding more marines than the skunk can carry. If any one would like to test this I'm curious what will happen if you add 1000 marines. Let me know ;))
+- Change player money (This is safe now. Changes accounts (all locations in save game), stats and save game info)
+- View player kwown object lists
+-- Add player known inventory objects to player known list
+- Faction relations and licences viewable and editable (This does not work. The game doesn't seem to use the area I expected)
+-- You can new relations between factions now
+-- It is not yet possible to add factions/licences. This will be added in a later version
+- Change NPC stats for all factions (default player faction)
+-- Get a list of faction NPCs with stats
+-- Change a single NPC stat
+-- Change stats of all selected NPCs (for faction)
+-- Change stats of all NPCs (for faction)
+-- Change stats of all NPCs of certain type (for faction)
+- Auto update to newest version (not for zipped release ;) )
+- Error handling, logging and simple error recovery
+- If many errors occur this can cause the loading of the save file to take a long time so be patient, please provide the save and log file if errors occur
+- Backup the save to folder with date time when loading the file and after saving. So you always have multiple backups.
+- The application contains an object structure which makes it easy to navigate the XML (internal for future development)
+- Cat\Dat extractor (v0.1.6 or higher):
+-- xr path is now saved. Auto search is optional.
+-- Extract selected files to selected folder (Asynsychrones)
+-- View Selected file with XML highlighting
+--- Search in viewed file for text
+-- Browse through driectory structure
+-- Filter on cat file name, path\filename contains, path\filename endswith (file extension for example)
+
+Known isues:
+- Adding skunk weapons slots breaks your weapon config
+- Faction relations and licences viewable and editable. Does not work as intended.
+
+Planned functionality:
+- v0.2
+-- Fix for the weapon slots bug and more testing
+- v0.3
+-- Translation of macro names to human readable names (Many already done)
+- v0.4
+-- Limit amount of marines to what skunk can carry with possible overide for the adventurous ;)
+- v1.0
+-- List ships in universe in list on the right and make editable on the left
+--- The list can be displayed in multiple ways: all ships, ships by location, ships by owner, ships by location/owner
+--- Change the owner
+- v1.1
+-- Add crew to Skunk
+
+- v?
+-- Add items to player kwown object lists (which haven't been propagated yet, low prio)
+- Integration with http://forum.egosoft.com/viewtopic.php?t=375559
+- Add station to sector or empty zone (for player or NPC). I want to add some NPC stations to DV to make it more complete.
+- Add ship.
+- Add resource to zone (need to determine feasabilty first see post unitrader)
+- Integrate functionality described in Simoom topic http://forum.egosoft.com/viewtopic.php?t=377686
